@@ -2,4 +2,4 @@
 
 Static files for SeeApps apps.
 
-- [Shopping. Simple. privacy policy](https://adam-see.github.io/shopping-simple-legal/privacy-policy)
+- [Shopping. Simple. privacy policy](https://seeapps.github.io/shopping-simple-legal/privacy-policy)
